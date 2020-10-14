@@ -1,6 +1,10 @@
 # Como agregar nuevos problemas
 
-Para agregar un nuevo problema se debe implementar la interfaz _Problem_ que se muestra en la Figura \ref{fig:metaheuristics}.  Esta interfaz posee los siguientes métodos:
+Para agregar un nuevo problema se debe implementar la interfaz _Problem_ que se muestra a continuación.
+
+![](images/nuevos_algoritmos/d_class_metaheuristics.svg)
+
+Esta interfaz posee los siguientes métodos:
 
 * _getNumberOfVariables_: Indica el número de variables del problema.
 * _getNumberOfObjectives_: Indica el número de objetivos del problema.
