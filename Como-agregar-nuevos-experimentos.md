@@ -187,4 +187,4 @@ public Map<String, String> getParameters() {
 }
 ```
 
-En [[Anotaciones|Anotaciones de la aplicación] se pueden ver la definición de cada una de las anotaciones permitidas por la aplicación.
+En [[Anotaciones|Anotaciones de la aplicación]] se pueden ver la definición de cada una de las anotaciones permitidas por la aplicación.
