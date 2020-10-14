@@ -1,4 +1,4 @@
-# Como agregar un nuevo experimento
+# Como agregar nuevos experimentos
 
 Un experimento, en el contexto de este programa, es una clase que contiene una lista de algoritmos para resolver un problema específico. Los algoritmos que conforman el experimento deben ser de un mismo tipo, por ejemplo, "n" repeticiones del Algoritmo Genético. Actuando "n" como el número de ejecuciones independientes del algoritmo. A continuación se muestran las interfaces del módulo metaheurísticas y incluyendo las clases utilizadas para los experimentos.
 
@@ -187,4 +187,4 @@ public Map<String, String> getParameters() {
 }
 ```
 
-En [Anotaciones](Anotaciones%20permitidas.md) se pueden ver la definición de cada una de las anotaciones permitidas por la aplicación.
+En [[Anotaciones|Anotaciones de la aplicación] se pueden ver la definición de cada una de las anotaciones permitidas por la aplicación.

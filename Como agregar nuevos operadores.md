@@ -1,4 +1,4 @@
-# Como agregar un nuevo operador
+# Como agregar nuevos operadores
 
 Para crear un nuevo operador se debe implementar la interfaz _Operator_ o alguna de sus subinterfaces o subclases. La interfaz se muestra ea continuación.
 

@@ -1,6 +1,5 @@
-# Como agregar un nuevo algoritmo
+# Como agregar nuevos algoritmos
 Para agregar un nuevo algoritmo a la aplicación se debe implementar la interfaz _Algorithm_. En la siguiente figura se puede ver la interfaz correspondiente.
-
 
 ![Diagrama de clases del módulo de metaheurísticas](images/nuevos_algoritmos/d_class_metaheuristics.svg)   
 

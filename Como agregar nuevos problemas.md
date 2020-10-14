@@ -1,4 +1,4 @@
-# Como agregar un nuevo problema
+# Como agregar nuevos problemas
 
 Para agregar un nuevo problema se debe implementar la interfaz _Problem_ que se muestra en la Figura \ref{fig:metaheuristics}.  Esta interfaz posee los siguientes métodos:
 
