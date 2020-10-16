@@ -1,6 +1,6 @@
 # Como agregar nuevos experimentos
 
-Un experimento, en el contexto de este programa, es una clase que contiene una lista de algoritmos para resolver un problema específico. Los algoritmos que conforman el experimento deben ser de un mismo tipo, por ejemplo, "n" repeticiones del Algoritmo Genético. Actuando "n" como el número de ejecuciones independientes del algoritmo. A continuación se muestran las interfaces del módulo metaheurísticas y incluyendo las clases utilizadas para los experimentos.
+Un experimento, en el contexto de este programa, es una clase que contiene una lista de algoritmos para resolver un problema específico. Los algoritmos que conforman el experimento deben ser de un mismo tipo, por ejemplo, "n" repeticiones del Algoritmo Genético. Actuando "n" como el número de ejecuciones independientes del algoritmo. A continuación se muestran las interfaces del módulo metaheurísticas incluyendo las clases utilizadas para los experimentos.
 
 ![](images/nuevos_experimentos/d_class_metaheuristics_extendido.svg)
 
@@ -24,7 +24,7 @@ En el constructor público de la clase que herede de una de las subinterfaces de
 
 Las clases que implementen cualquiera de las dos interfaces mencionadas anteriormente deben ser guardados en una estructura de datos, la cual es recorrida cuando se inicie la ejecución del programa y analizada usando la _Java Reflection API_. Este análisis consistirá en escanear y validar el cumplimiento de la convención establecida para las clases que implementan está interfaz. Esta convención consiste en lo siguiente:
 
-* La clase debe contener un único constructor que use la anotación _@NewProblem_.
+* La clase "Registrable" debe contener un único constructor que use la anotación _@NewProblem_.
 * Si el constructor requiere parámetros éstos deben estar descritos usando la anotación _@Parameters_.
 * El constructor debe declarar los parámetros en el siguiente orden, de acuerdo con su tipo.
   
@@ -45,7 +45,30 @@ El orden en el que son inyectados los parámetros consiste en el siguiente:
 
 Una vez que se haya configurado el problema a través de la interfaz, se creará la instancia de la clase que hereda de _Registrable_ y se llamará a su método _build_, para crear el experimento y comenzar su ejecución.
 
-La estructura de datos para registrar las clases que heredan de _SingleObjectiveRegistrable_ y _MonoObjectiveRegistrable_ se encontrará en la clase _RegistrableConfiguration_.
+La estructura de datos para registrar las clases que heredan de _SingleObjectiveRegistrable_ y _MonoObjectiveRegistrable_ se encontrará en la clase _RegistrableConfiguration_ del paquete _application_ que consiste en dos listas con los experimentos existentes en la aplicación como se muestra a continuación.
+
+```java
+package application;
+
+public final class RegistrableConfiguration {
+	public static final List<Class<? extends SingleObjectiveRegistrable>> SINGLEOBJECTIVES_PROBLEMS = new ArrayList<>();
+	public static final List<Class<? extends MultiObjectiveRegistrable>> MULTIOBJECTIVES_PROBLEMS = new ArrayList<>();
+
+	//Agrega a la interfaz en el menu de optimización monoobjetivo
+	static {
+		SINGLEOBJECTIVES_PROBLEMS.add(PipeOptimizingRegister.class);
+	}
+	
+	//Agrega a la interfaz en el menu de optimización multiobjetivo
+	static {
+        // Cada uno de las siguientes sentencias agregan un registrable que resuelve el mismo problema pero utilizando diferentes algoritmos.
+		MULTIOBJECTIVES_PROBLEMS.add(PumpSchedulingNSGAIIRegister.class);
+		MULTIOBJECTIVES_PROBLEMS.add(PumpSchedulingSMPSORegister.class);
+		MULTIOBJECTIVES_PROBLEMS.add(PumpSchedulingSPA2Register.class);
+	}
+ 
+}
+```
 
 A continuación se muestra un ejemplo del constructor utilizado para el problema de los costos de las tuberías (_PipeOptimizingRegistrable_).
 

@@ -1,6 +1,6 @@
 # Como agregar nuevos operadores
 
-Para crear un nuevo operador se debe implementar la interfaz _Operator_ o alguna de sus subinterfaces o subclases. La interfaz se muestra ea continuación.
+Para crear un nuevo operador se debe implementar la interfaz _Operator_ o alguna de sus subinterfaces o subclases. La interfaz se muestra a continuación.
 
 ![](images/nuevos_algoritmos/d_class_metaheuristics.svg)
 
@@ -56,3 +56,5 @@ public CustomMutation() {
     //code
 }
 ```  
+
+Si ha creado un nuevo operador y quiere agregarlo para resolver los problemas ya implementados, debe modificar las clases "_Registrable_" utilizadas para generar el experimento. Asegure que la signatura de su operador coincida con la de los párametros de los operadores esperados por el algoritmo. Si su operador no tiene una signatura que coincide con la esperada con los algoritmos, puede realizar una copia del algoritmo y modificarlo para funcionar con su operador y posteriormente generar una nueva clase "_Registrable_". Para mas información de como crear un algoritmo dirigete a [[Como agregar nuevos algoritmos]], mientras que para crear nuevos experimentos ve a [[Como agregar nuevos experimentos]].

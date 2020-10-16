@@ -31,3 +31,5 @@ public Network applySolutionToNetwork(Network network, Solution<?> solution) {
     return network;
 }
 ```
+
+Una vez que ha agregado un nuevo problema debe crear el [[experimento|Como agregar nuevos experimentos]] para que este pueda ser ejecutado desde la interfaz gráfica.
