@@ -54,25 +54,25 @@ Si la ventana con la información del elemento de la red esta abierta, ésta ser
 
 Para realizar una simulación utilizando los valores que vienen en el archivo de red debe presionar sobre el boton de ejecución. En la siguiuente imagen este boton se puede visualizar bordeado por un cuadro rojo.
 
-![](images/funcionalidades/realizar_simulación/ejecutar.png)
+![](images/funcionalidades/realizar_simulacion/ejecutar.png)
 
 Una vez presionado el boton de ejecución se activara el boton de reporte mostrado a su lado. Al presionar sobre este boton se abrira la interfaz de reporte para ver los resultados de la simulación. En la siguiente imagen puede ver que el boton se ha activado y la interfaz utilizada para presentar los resultados cuando la red solo tiene un periodo de simulación.
 
-![](images/funcionalidades/realizar_simulación/activacion_de_reporte.png)
+![](images/funcionalidades/realizar_simulacion/activacion_de_reporte.png)
 
 Desde la interfaz puede indicar sobre que elemento quiere obtener el reporte. Éste puede ser generados para nodos los enlaces.
 
-![](images/funcionalidades/realizar_simulación/ventana_resultados_un_periodo.png)
+![](images/funcionalidades/realizar_simulacion/ventana_resultados_un_periodo.png)
 
 Una vez seleccionado lo que se quiere mostrar y pulsar el boton OK se muestran los datos como en la siguiente imagen.
 
-![](images/funcionalidades/realizar_simulación/ventana_resultados_un_periodo_reporte.png)
+![](images/funcionalidades/realizar_simulacion/ventana_resultados_un_periodo_reporte.png)
 
 En el caso de que la red realice una simulación por periodo de tiempo prolongado (simule más de un periodo) la interfaz visualizada permite indicar la hora del reporte a obtener o mostrar una serie de tiempo para un elemento específico de la red.
 
 Para mostrar la serie de tiempo de un elemento específico de la red debe seleccionar si este es un nodo o un enlace y posteriormente hacer click sobre el elemento a reportar. Como se puede ver en la siguiente imagen.
 
-![](images/funcionalidades/realizar_simulación/ventana_resultados_multiples_periodos_reporte.png)
+![](images/funcionalidades/realizar_simulacion/ventana_resultados_multiples_periodos_reporte.png)
 
 --- 
 
