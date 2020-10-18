@@ -126,11 +126,11 @@ Desde la pestaña del gráfico se puede guardar este en formato png. El archivo 
 
 Una vez terminada la ejecución del experimento se abre en la interfaz principal una pestaña con los resultados de éste. En el caso de los experimentos utilizando algoritmos monoobjetivos, la pestaña contiene la misma cantidad de resultados que el número de repeticiones del algoritmo configurado. Cada una de estas soluciones corresponde a la mejor solución de cada una de las repeticiones y de entre ellas la mejor es marcada con el color verde como se muestra a continuación.
 
-![](images/funcionalidades/resolver_problema/pestaña_resultados_monoobjetivo.png)
+![](images/funcionalidades/resolver_problema/pestania_resultados_monoobjetivo.png)
 
 Por otro lado, para los experimentos multiobjetivos, al momento de finalizar la ejecución del experimento, de las soluciones de cada una de las repeticiones del algoritmo utilizado (Cada solución tiene su propia frontera de pareto en los algoritmos multiobjetivos), se obtiene la **Frontera de Pareto** final resultante (De las fronteras de los diversos algoritmos multiobjetivos ejecutados se combinan las soluciones en un solo conjunto y se obtiene la frontera de éste).
 
-![](images/funcionalidades/resolver_problema/pestaña_resultados_multiobjetivo.png)
+![](images/funcionalidades/resolver_problema/pestania_resultados_multiobjetivo.png)
 
 ### Guardar los resultados
 
