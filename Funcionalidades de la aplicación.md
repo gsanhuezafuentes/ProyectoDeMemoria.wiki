@@ -78,7 +78,7 @@ Para mostrar la serie de tiempo de un elemento específico de la red debe selecc
 
 ## Resolver un problema
 
-La aplicación cuenta con algunos problemas ya implementados siendo necesario solamente cargar la red y indicar el problema a abordar. Para esto debe buscar el problema que quiere resolver en el menu de la aplicación. Si el problema que quiere resolver no está implementado y tiene conocimientos en programación en el lenguaje Java puede implementarlo usted mismo como se muestra en [[como agregar nuevos operadores]]. La siguiente imagen muestra los menús donde están los problemas.
+La aplicación cuenta con algunos problemas ya implementados siendo necesario solamente cargar la red y indicar el problema a abordar. Para esto debe buscar el problema que quiere resolver en el menu de la aplicación. Si el problema que quiere resolver no está implementado y tiene conocimientos en programación en el lenguaje Java puede implementarlo usted mismo como se muestra en [[como agregar nuevos problemas]]. La siguiente imagen muestra los menús donde están los problemas.
 
 ![](images/funcionalidades/resolver_problema/menu_problemas.png)
 
