@@ -56,7 +56,6 @@ donde:
 *   $r_t$: Valor indicando si en el periodo $t$ hubo un cambio de estado en la bomba desde apagado a encendido. Este valor es 1 cuando la bomba ha sido encendida.
 
 La funciones de los [costos energeticos](#101) y los [costos de mantenimiento](#102) deben cumplir las siguientes restricciones:
-% restricciones asociadas a la conservación de la masa y la energía; la presión mínima, el caudal en la bomba $n$ y el nivel de agua almacenado en el reservorio en un periodo de tiempo especifico.
 
 **Conservación de la masa**:
 
